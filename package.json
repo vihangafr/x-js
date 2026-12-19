@@ -1,0 +1,37 @@
+{
+  "name": "@vihangayt_npm/x.js",
+  "version": "1.0.1",
+  "description": "X (Twitter) scraper: tweets, media and video download links, profiles, user timelines and threads. No API key needed.",
+  "main": "index.js",
+  "types": "index.d.ts",
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "twitter",
+    "x",
+    "x-downloader",
+    "twitter-downloader",
+    "twitter-scraper",
+    "tweet",
+    "video-downloader",
+    "scraper",
+    "vihangayt"
+  ],
+  "author": "VihangaYT <https://vihangayt.com>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/vihangafr/x-js.git"
+  },
+  "homepage": "https://vihangayt.com",
+  "bugs": {
+    "url": "https://github.com/vihangafr/x-js/issues"
+  }
+}
